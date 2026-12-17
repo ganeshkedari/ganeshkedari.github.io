@@ -1,0 +1,222 @@
+[
+  {
+    "title": "Murud-Janjira Fort from the Sea",
+    "location": "Murud, Maharashtra",
+    "image": "Janjira_in_sea.jpg",
+    "alt": "Low stone ramparts and rounded bastions on an island across calm water",
+    "description": "From offshore, Janjira looks like a ring of stone walls and rounded bastions rising straight from the Arabian Sea.",
+    "mapQuery": "Murud-Janjira Fort, Rajapuri, Maharashtra"
+  },
+  {
+    "title": "Murud-Janjira Palace Ruins",
+    "location": "Murud, Maharashtra",
+    "image": "Janjira_Palace.jpg",
+    "alt": "Multi-storey stone ruins with rows of window openings inside Janjira Fort",
+    "description": "Rows of empty window openings frame the remains of the palace inside Murud-Janjira. The ruins show how the island stronghold housed a community behind its sea walls.",
+    "mapQuery": "Murud-Janjira Fort, Rajapuri, Maharashtra"
+  },
+  {
+    "title": "Kalal Bangadi Cannon",
+    "location": "Murud-Janjira Fort, Maharashtra",
+    "image": "Janjira_KalalBangadi.jpg",
+    "alt": "Weathered cannon pointing through a stone arch at Murud-Janjira Fort",
+    "description": "Kalal Bangadi is one of Janjira’s three best-known cannons. This view looks along its barrel toward an opening in the fort wall.",
+    "mapQuery": "Murud-Janjira Fort, Rajapuri, Maharashtra"
+  },
+  {
+    "title": "Murud-Janjira Fort Interior",
+    "location": "Murud, Maharashtra",
+    "image": "Janjira_ruins.jpg",
+    "alt": "Stone arches, ruined walls and a dirt path inside Janjira Fort",
+    "description": "A path winds between arches, foundations and crumbling walls inside Janjira. The scattered ruins give a sense of how much was built within the island fort.",
+    "mapQuery": "Murud-Janjira Fort, Rajapuri, Maharashtra"
+  },
+  {
+    "title": "Padmadurg Fort from the Sea",
+    "location": "Murud, Maharashtra",
+    "image": "Padmadurga_murud.jpg",
+    "alt": "Long stone walls of Padmadurg Fort seen across the water",
+    "description": "Also known as Kasa Fort, Padmadurg sits on a rocky island northwest of Janjira. From the water, its long defensive wall is visible just above the waves.",
+    "mapQuery": "Padmadurg Fort, Murud, Maharashtra"
+  },
+  {
+    "title": "Padmadurg Fort Ramparts",
+    "location": "Murud, Maharashtra",
+    "image": "Padmadurga_murud_walls.jpg",
+    "alt": "Rounded stone bastions at Padmadurg Fort with waves breaking below",
+    "description": "A closer view shows Padmadurg’s rounded bastions and openings in the upper walls. The masonry rises directly from the rocky shoreline.",
+    "mapQuery": "Padmadurg Fort, Murud, Maharashtra"
+  },
+  {
+    "title": "Shivneri Fort",
+    "location": "Junnar, Maharashtra",
+    "image": "Shivneri.JPG",
+    "alt": "Square stone building with a crenellated roofline on the Shivneri plateau",
+    "description": "A square stone building stands on Shivneri’s hilltop plateau near Junnar. The fort is the birthplace of Chhatrapati Shivaji Maharaj."
+  },
+  {
+    "title": "Dhavalgad Fort",
+    "location": "Purandar, Maharashtra",
+    "image": "Dhavalgad.jpg",
+    "alt": "Hilltop pavilion and flag silhouetted against the low sun at Dhavalgad",
+    "description": "A pavilion and flag are silhouetted against the low sun at Dhavalgad. The fort’s remains sit on the Bhuleshwar range near Amble village in Purandar.",
+    "mapQuery": "Dhavalgad Fort, Amble, Purandar, Pune, Maharashtra"
+  },
+  {
+    "title": "Dharmaveergad Gateway",
+    "location": "Pedgaon, Maharashtra",
+    "image": "Dharmvirgad.JPG",
+    "alt": "Freestanding stone gateway and flagpole beneath bright clouds at Pedgaon",
+    "description": "A lone stone gateway stands beyond an open field at Dharmaveergad, also known as Bahadurgad. The fort sits on the north bank of the Bhima River.",
+    "mapQuery": "Dharmaveergad Fort, Pedgaon, Maharashtra"
+  },
+  {
+    "title": "Fort JadhavGADH Cannon",
+    "location": "Jadhavwadi, Maharashtra",
+    "image": "Jadhavgad_Cannon.jpg",
+    "alt": "Old cannon on a large wooden-spoked wheel against a stone wall",
+    "description": "A cannon with a large spoked wheel is displayed at Fort JadhavGADH. The former Maratha fort at Jadhavwadi now operates as a heritage hotel.",
+    "mapQuery": "Fort JadhavGADH, Jadhavwadi, Maharashtra"
+  },
+  {
+    "title": "Murarbaji Statue at Purandar Fort",
+    "location": "Purandar, Maharashtra",
+    "image": "Purandhar_Statue.jpg",
+    "alt": "Garlanded statue of Murarbaji Deshpande against a green ridge",
+    "description": "A garlanded statue of Murarbaji Deshpande overlooks the green slopes of Purandar, the fort he defended against Mughal forces.",
+    "mapQuery": "Purandar Fort, Pune, Maharashtra"
+  },
+  {
+    "title": "Sinhagad Fort Valley View",
+    "location": "Pune, Maharashtra",
+    "image": "Sinhgad.jpg",
+    "alt": "Layered hills and a broad valley seen from Sinhagad Fort",
+    "description": "A wide view from Sinhagad looks over a dark ridge into a hazy valley. The fort sits high in the Sahyadri hills southwest of Pune.",
+    "mapQuery": "Sinhagad Fort, Pune, Maharashtra"
+  },
+  {
+    "title": "Sinhagad Fort Cliffside",
+    "location": "Pune, Maharashtra",
+    "image": "Sinhgad_Cliff.jpg",
+    "alt": "Railing beside a rocky path overlooking steep hills at Sinhagad",
+    "description": "A railing follows the rocky cliff edge at Sinhagad, with steep slopes dropping toward the valleys below.",
+    "mapQuery": "Sinhagad Fort, Pune, Maharashtra"
+  },
+  {
+    "title": "View from Pratapgad Fort",
+    "location": "Satara, Maharashtra",
+    "image": "Pratapgad.jpg",
+    "alt": "View over a forested valley and winding road from a rocky ledge",
+    "description": "A winding road traces the valley below Pratapgad. From the rocky lookout, forested slopes give way to layers of distant Western Ghats hills.",
+    "mapQuery": "Pratapgad Fort, Satara, Maharashtra"
+  },
+  {
+    "title": "Bhuikot Fort",
+    "location": "Solapur, Maharashtra",
+    "image": "Solapur_fort.jpg",
+    "alt": "Stone bastion at Solapur’s Bhuikot Fort above green shrubs",
+    "description": "Green shrubs frame a stone bastion at Bhuikot Fort, one of Solapur’s historic landmarks. The upright battlements mark the edge of the fort’s defensive wall."
+  },
+  {
+    "title": "Cabo de Rama Fort",
+    "location": "Canacona, Goa",
+    "image": "cabo_de_rama_goa.jpg",
+    "alt": "Old cannon barrels lying beside a low stone wall at Cabo de Rama Fort",
+    "description": "Old cannon barrels lie beside a low rampart at this coastal fort in South Goa. The Portuguese rebuilt the fort after taking control of the headland in 1763."
+  },
+  {
+    "title": "Golconda Fort at Dusk",
+    "location": "Hyderabad, Telangana",
+    "image": "Golkonda_hydrabad.jpg",
+    "alt": "Rows of stone arches beneath a pink evening sky at Golconda Fort",
+    "description": "Twilight settles over tiers of stone arches at Golconda Fort. The Qutb Shahi rulers rebuilt and expanded the fortified complex.",
+    "mapQuery": "Golconda Fort, Hyderabad, Telangana"
+  },
+  {
+    "title": "Golconda Fort Garden Walk",
+    "location": "Hyderabad, Telangana",
+    "image": "Golkonda_gardens_hydrabad.jpg",
+    "alt": "A garden path bordered by shrubs below Golconda’s stone walls",
+    "description": "A paved path passes between flowering shrubs under Golconda’s walls. The garden sits well below the higher ramparts of the fort.",
+    "mapQuery": "Golconda Fort, Hyderabad, Telangana"
+  },
+  {
+    "title": "Amer Fort Courtyard Garden",
+    "location": "Amer, Jaipur, Rajasthan",
+    "image": "AmerFortGardens.jpg",
+    "alt": "Geometric garden beds and stone walkways in front of a palace arcade",
+    "description": "Stone walkways divide the formal garden into geometric beds. The carved arcade behind it gives a sense of Amer Fort’s palace courtyards.",
+    "mapQuery": "Amer Fort, Jaipur, Rajasthan"
+  },
+  {
+    "title": "Maota Lake from Amer Fort",
+    "location": "Amer, Jaipur, Rajasthan",
+    "image": "ViewFromAmerFort.jpg",
+    "alt": "Maota Lake, a geometric island garden and hills viewed from above",
+    "description": "Looking down from Amer Fort, the geometric beds of Kesar Kyari stand out on an island in Maota Lake, with the Aravalli hills behind it.",
+    "mapQuery": "Amer Fort, Jaipur, Rajasthan"
+  },
+  {
+    "title": "Fort Chandragupt Hotel",
+    "location": "Jaipur, Rajasthan",
+    "image": "FortChandraguptResort.jpg",
+    "alt": "A blue swimming pool below ornate balconies at Fort Chandragupt",
+    "description": "Arched balconies and domed pavilions overlook the rooftop pool at Fort Chandragupt, a heritage-style hotel in Jaipur.",
+    "mapQuery": "Fort Chandragupt Hotel, Jaipur, Rajasthan"
+  },
+  {
+    "title": "Chittorgarh Fort at Night",
+    "location": "Chittorgarh, Rajasthan",
+    "image": "Chittorgad.jpg",
+    "alt": "Stone walls and buildings at Chittorgarh Fort lit in several colours at night",
+    "description": "Coloured lights pick out the stone walls and buildings of Chittorgarh Fort after dark. The hilltop complex is part of the UNESCO-listed Hill Forts of Rajasthan.",
+    "mapQuery": "Chittorgarh Fort, Chittorgarh, Rajasthan"
+  },
+  {
+    "title": "Kumbhalgarh Fort",
+    "location": "Rajsamand, Rajasthan",
+    "image": "Kumbhalgad.jpg",
+    "alt": "Kumbhalgarh Fort above stepped stone ramparts under a blue sky",
+    "description": "The ramparts rise in layers toward Kumbhalgarh’s hilltop buildings. The Mewar stronghold is one of six forts in the UNESCO-listed Hill Forts of Rajasthan."
+  },
+  {
+    "title": "Haldighati Battle Display",
+    "location": "Rajsamand, Rajasthan",
+    "image": "Haldi_Ghati.jpg",
+    "alt": "A sculptural scene featuring an elephant and a mounted rider",
+    "description": "The elephant and mounted rider form a sculptural battle scene at Haldighati, the mountain pass where Maharana Pratap fought Mughal forces in 1576.",
+    "mapQuery": "Haldighati, Rajsamand, Rajasthan"
+  },
+  {
+    "title": "Palace Façade in Udaipur",
+    "location": "Udaipur, Rajasthan",
+    "image": "Uday_Palace_Udaypur.jpg",
+    "alt": "Curved cream-coloured palace walls beneath a row of domed pavilions",
+    "description": "A curved palace façade fills the frame, with covered balconies and domed pavilions set against Udaipur’s blue sky.",
+    "mapQuery": "Udaipur, Rajasthan"
+  },
+  {
+    "title": "Mehrangarh Fort from Below",
+    "location": "Jodhpur, Rajasthan",
+    "image": "Meharangad.jpg",
+    "alt": "The silhouette of Mehrangarh Fort on a rocky hill above Jodhpur",
+    "description": "Backlighting silhouettes Mehrangarh high above the rocky terrain of Jodhpur. The hilltop setting makes its defensive position easy to see.",
+    "mapQuery": "Mehrangarh Fort, Jodhpur, Rajasthan"
+  },
+  {
+    "title": "Mehrangarh Palace Façade",
+    "location": "Jodhpur, Rajasthan",
+    "image": "Meharangad_haveli.jpg",
+    "alt": "Layers of finely carved balconies and small windows inside Mehrangarh Fort",
+    "description": "Rows of carved balconies and small windows cover this palace façade inside Mehrangarh, showing the fine stonework of the fort’s residential buildings.",
+    "mapQuery": "Mehrangarh Fort, Jodhpur, Rajasthan"
+  },
+  {
+    "title": "Jaisalmer Fort at Night",
+    "location": "Jaisalmer, Rajasthan",
+    "image": "JaisalmerFort_in_night.jpg",
+    "alt": "Lit sandstone bastions and walls against a dark sky",
+    "description": "Warm lighting picks out Jaisalmer Fort’s rounded sandstone bastions against the night sky. It is one of the UNESCO-listed Hill Forts of Rajasthan.",
+    "mapQuery": "Jaisalmer Fort, Jaisalmer, Rajasthan"
+  }
+]

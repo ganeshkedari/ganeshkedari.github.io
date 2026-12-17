@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Ambarnath Shiva Temple",
+    "location": "Ambarnath, Maharashtra",
+    "image": "Ambarnath_Temple.jpg",
+    "alt": "Dark carved stone temple with a saffron flag over the roofline",
+    "description": "A saffron flag rises above the dark stone carvings of Ambarnath’s Shiva temple. The richly sculpted exterior is built in basalt.",
+    "mapQuery": "Ambarnath Shiva Temple, Ambarnath, Maharashtra"
+  },
+  {
+    "title": "Chaturmukh Shiv Temple",
+    "location": "Darewadi, Pune",
+    "image": "ChaturmukhShivTemple.jpg",
+    "alt": "Flower-adorned trident on a stone sculpture between rows of pillars",
+    "description": "A flower-adorned trident stands in the foreground at Chaturmukh Shiv Temple, with stone pillars lining the path behind it.",
+    "mapQuery": "18.39653,73.91559"
+  },
+  {
+    "title": "Datta Temple at Ganagapur",
+    "location": "Ganagapur, Karnataka",
+    "image": "Datta_Mandir_Ganagapur.jpg",
+    "alt": "Tall multicoloured entrance tower covered in sculpted figures",
+    "description": "A brightly painted tower filled with sculpted figures marks the entrance to the Datta shrine at Deval Ganagapur, a pilgrimage centre in Kalaburagi district.",
+    "mapQuery": "Shri Dattatreya Temple, Deval Ganagapur, Karnataka"
+  },
+  {
+    "title": "Harihareshwar Coastal Walkway",
+    "location": "Harihareshwar, Maharashtra",
+    "image": "Harihareshwar_walkway.JPG",
+    "alt": "Stepped path with railings between rocky slopes leading toward the sea",
+    "description": "The stepped coastal path at Harihareshwar narrows between two rock faces before opening onto the Arabian Sea.",
+    "mapQuery": "Harihareshwar Temple, Raigad, Maharashtra"
+  },
+  {
+    "title": "Kamaladevi Temple",
+    "location": "Karmala, Maharashtra",
+    "image": "KamalaDevi_Karmala.jpeg",
+    "alt": "Tall carved stone towers rising from a temple courtyard under blue skies",
+    "description": "Tall stone towers dominate the open courtyard at Kamaladevi Temple, a landmark in Karmala in Solapur district.",
+    "mapQuery": "Kamaladevi Temple, Karmala, Maharashtra"
+  },
+  {
+    "title": "Khandoba Temple at Nimgaon",
+    "location": "Nimgaon, Pune district",
+    "image": "Nimgaon_khandoba_nimgaon.jpg",
+    "alt": "Hand holding a yellow offering toward the gold-toned temple towers",
+    "description": "A yellow offering fills the foreground, with the towers of Nimgaon’s Khandoba temple visible behind it.",
+    "mapQuery": "Nimgaon Khandoba Temple, Rajgurunagar, Maharashtra"
+  },
+  {
+    "title": "Khandoba Temple Stone Passage",
+    "location": "Nimgaon, Pune district",
+    "image": "khandoba_nimgaon.jpg",
+    "alt": "Repeating pale stone arches along a narrow passage at Nimgaon",
+    "description": "Successive stone arches create a repeating pattern along a passage at the Khandoba temple in Nimgaon.",
+    "mapQuery": "Nimgaon Khandoba Temple, Rajgurunagar, Maharashtra"
+  },
+  {
+    "title": "Ganapati Shrine at Pali",
+    "location": "Pali, Maharashtra",
+    "image": "Pali_MahaGanapati.png",
+    "alt": "Hand holding a red flower before a dark temple wall and tiered spire",
+    "description": "A red flower offering stands out against the dark stone and tiered roof of the Ganapati shrine photographed at Pali.",
+    "mapQuery": "Pali, Raigad, Maharashtra"
+  },
+  {
+    "title": "Prati Shirdi Sai Baba Temple",
+    "location": "Shirgaon, Pune",
+    "image": "pratishirdi.jpeg",
+    "alt": "Warm-toned carved temple façade with balconies against the sky",
+    "description": "Looking upward brings out the carved balconies and layered roof of the Sai Baba shrine at Shirgaon, known as Prati Shirdi.",
+    "mapQuery": "Prati Shirdi Sai Baba Temple, Shirgaon, Maharashtra"
+  },
+  {
+    "title": "Saptakoteshwar Temple through the Arch",
+    "location": "Narve, Goa",
+    "image": "Saptkoteshwar_goa.jpg",
+    "alt": "Domed temple tower seen behind a low, rough stone arch",
+    "description": "A low stone arch frames the domed tower of Saptakoteshwar Temple, a Shiva shrine at Narve in Goa.",
+    "mapQuery": "Shri Saptakoteshwar Temple, Narve, Goa"
+  },
+  {
+    "title": "Saptakoteshwar Temple Courtyard",
+    "location": "Narve, Goa",
+    "image": "Saptkoteshwar_temple_Goa.jpg",
+    "alt": "Red and white temple walls and a domed tower seen across the courtyard",
+    "description": "The courtyard view shows the red-and-white walls of Saptakoteshwar Temple, with its domed tower set back from the entrance.",
+    "mapQuery": "Shri Saptakoteshwar Temple, Narve, Goa"
+  },
+  {
+    "title": "Shambhu Mahadev Temple at Night",
+    "location": "Phursungi, Pune",
+    "image": "Shambhu_Mahadev_Fursungi.gif",
+    "alt": "Temple outlined in coloured lights reflected across a wet courtyard",
+    "description": "Coloured lights trace the temple’s roof and reflect across the wet courtyard at Shambhu Mahadev Mandir in Phursungi.",
+    "mapQuery": "Shree Shambhu Mahadev Mandir, Phursungi, Pune"
+  },
+  {
+    "title": "Steps to Dhokeshwar Caves",
+    "location": "Takli Dhokeshwar, Maharashtra",
+    "image": "Takli_Dhokeshwar.jpeg",
+    "alt": "Uneven stone steps climbing between walls to a dark doorway",
+    "description": "Worn stone steps rise between rough walls to the entrance of the Dhokeshwar cave shrine near Takli in Parner.",
+    "mapQuery": "Dhokeshwar Caves, Takli Dhokeshwar, Maharashtra"
+  },
+  {
+    "title": "Titwala Mahaganapati Temple",
+    "location": "Titwala, Maharashtra",
+    "image": "Titwala_Ganesh_Temple.jpg",
+    "alt": "Hand holding a red offering in front of a temple entrance",
+    "description": "A red offering is held up toward the entrance of Titwala’s Siddhivinayak Mahaganapati Temple, a Ganesh shrine in Thane district.",
+    "mapQuery": "Siddhivinayak Mahaganapati Temple, Titwala, Maharashtra"
+  },
+  {
+    "title": "Tulja Bhavani Temple Gateway",
+    "location": "Tuljapur, Maharashtra",
+    "image": "Tulaja_bhavani_tulajapur.jpg",
+    "alt": "Tall stone gateway with a pointed arch and a saffron flag",
+    "description": "A high pointed arch marks this gateway at Tulja Bhavani Temple, with a saffron flag above the stonework.",
+    "mapQuery": "Shri Tulja Bhavani Temple, Tuljapur, Maharashtra"
+  },
+  {
+    "title": "Shrinath Mhaskoba Temple",
+    "location": "Veer, Purandar",
+    "image": "Veer_Mhaskoba.jpg",
+    "alt": "Colourfully painted temple tower rising above a darker stone façade",
+    "description": "The bright bands of the temple tower contrast with the darker stone below at the Mhaskoba shrine in Veer village.",
+    "mapQuery": "Shrinath Mhaskoba Temple, Veer, Purandar, Maharashtra"
+  },
+  {
+    "title": "Lakshmi Narasimha Temple at Nira Narsingpur",
+    "location": "Nira Narsingpur, Maharashtra",
+    "image": "nrusinh_temple_nira_narsinhpur.jpg",
+    "alt": "Broad stone steps climbing to a gateway between rounded bastions",
+    "description": "A broad flight of steps leads to the fortified gateway of the Lakshmi Narasimha temple at Nira Narsingpur.",
+    "mapQuery": "Shree Lakshmi Nrisimha Temple, Nira Narsingpur, Maharashtra"
+  },
+  {
+    "title": "Nira Narsingpur Ghats",
+    "location": "Nira Narsingpur, Maharashtra",
+    "image": "nrusinh_temple_nira_narsinhpur_ghats.jpg",
+    "alt": "Stepped stone terraces under the walls of the temple complex",
+    "description": "Broad stone tiers descend below the temple walls toward the riverbank near the Nira and Bhima confluence.",
+    "mapQuery": "Shree Lakshmi Nrisimha Temple, Nira Narsingpur, Maharashtra"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Parrots at Sunny’s World",
+    "location": "Pune, Maharashtra",
+    "image": "Bird_Park_Sunnys_World_Panshet.jpg",
+    "alt": "Red and green parrots perched on branching wood",
+    "description": "A group of vividly coloured parrots perch close together on branching wood, with their red heads standing out against green wings.",
+    "mapQuery": "Sunny’s World Resort, Pashan-Sus Road, Pune"
+  },
+  {
+    "title": "Elephant Ride at Amer",
+    "location": "Amer, Jaipur, Rajasthan",
+    "image": "Elephant_Safari_Amer.jpg",
+    "alt": "Elephant carrying riders along a shaded stone path",
+    "description": "An elephant carrying riders approaches along a paved, tree-lined path in Amer, the historic town north of Jaipur.",
+    "mapQuery": "Amer, Jaipur, Rajasthan"
+  },
+  {
+    "title": "Monkey at Lenyadri",
+    "location": "Junnar, Maharashtra",
+    "image": "Monkey_on_Lenyadri.jpg",
+    "alt": "Monkey sitting on a stone ledge above fields and hills",
+    "description": "A monkey pauses on a stone ledge above the fields around Lenyadri, a hillside cave and temple complex near Junnar.",
+    "mapQuery": "Lenyadri Caves, Junnar, Maharashtra"
+  },
+  {
+    "title": "Camels at Sam Sand Dunes",
+    "location": "Jaisalmer, Rajasthan",
+    "image": "Sam_Dunes_Jaisalmer_Camels.jpg",
+    "alt": "Two camels carrying riders across sand dunes at dusk",
+    "description": "Two camels cross the Sam dunes as the sky fades toward evening. The dunes lie in the Thar Desert west of Jaisalmer.",
+    "mapQuery": "Sam Sand Dunes, Jaisalmer, Rajasthan"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Cabo de Rama Beach",
+    "location": "South Goa",
+    "image": "Cabo_De_rama_Beach_Goa.jpg",
+    "alt": "Waves breaking on rounded dark pebbles below a rocky headland",
+    "description": "Surf runs over the rounded stones at the foot of the Cabo de Rama headland. Rocky cliffs frame this stretch of the South Goa coast.",
+    "mapQuery": "Cabo de Rama Beach, South Goa"
+  },
+  {
+    "title": "Zalor Beach at Sunset",
+    "location": "South Goa",
+    "image": "ZalorBeach_Goa.jpg",
+    "alt": "Fishing boat resting on sand near the water at sunset",
+    "description": "A fishing boat rests on the sand as the sun drops low over Zalor Beach. A few walkers remain near the waterline.",
+    "mapQuery": "Zalor Beach, South Goa"
+  },
+  {
+    "title": "Khadakwasla Reservoir",
+    "location": "Pune, Maharashtra",
+    "image": "Khadakwasala_Dam.jpg",
+    "alt": "Cloudy sky over the reservoir with shrubs and a bare tree in the foreground",
+    "description": "Low clouds hang above Khadakwasla’s wide reservoir. A bare tree in the foreground breaks up the view of the water and green shoreline.",
+    "mapQuery": "Khadakwasla Dam, Pune, Maharashtra"
+  },
+  {
+    "title": "Panshet Reservoir",
+    "location": "Panshet, Maharashtra",
+    "image": "PanshetDam.jpg",
+    "alt": "Coconut palms framing a glimpse of water and a distant hillside",
+    "description": "Palm fronds frame a glimpse of Panshet’s reservoir and the hillside beyond it.",
+    "mapQuery": "Panshet Dam, Pune, Maharashtra"
+  }
+]

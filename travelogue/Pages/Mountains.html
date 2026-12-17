@@ -11,9 +11,6 @@
   <meta content="all,follow" name="robots" />
   <!-- Bootstrap CSS-->
   <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <!-- Owl Carousel -->
-  <link href="../vendor/owl.carousel2/assets/owl.carousel.min.css" rel="stylesheet" />
-  <link href="../vendor/owl.carousel2/assets/owl.theme.default.min.css" rel="stylesheet" />
   <!-- Google fonts-->
   <link href="https://fonts.googleapis.com/css?family=Nunito:300,400&amp;display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css?family=Abril+Fatface&amp;display=swap" rel="stylesheet" />
@@ -41,32 +38,37 @@
     gtag('config', 'G-K9QXNM5084');
   </script>
   <script defer="" src="pageheader.js" type="text/javascript"></script>
+  <script src="../js/place-gallery.js" defer></script>
 </head>
 
-<body>
+<body class="place-gallery-page">
   <!-- Header-->
   <header-component></header-component>
-  <!-- Hero section -->
-  <section class="hero bg-center bg-cover" style="background: url(../img/mountains.JPG)">
-    <div class="dark-overlay py-5">
-      <div class="overlay-content">
-        <div class="container py-5 text-white text-center">
-          <h1>Mountains</h1>
-          <p>The mountains are calling and I must go - John Muir</p>
+  <main>
+    <!-- Hero section -->
+    <section class="hero bg-center bg-cover" style="background: url(../img/mountains.JPG)">
+      <div class="dark-overlay py-5">
+        <div class="overlay-content">
+          <div class="container py-5 text-white text-center">
+            <h1>Mountains</h1>
+            <p>The mountains are calling and I must go - John Muir</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-  <!-- Blog listing -->
-  <section class="pt-5">
-    <div class="container pt-5">
-      <div class="row mb-5">
-        <div class="col-lg-12 text-center">
-          <h2>Content Coming Soon</h2>
-        </div>
+    </section>
+
+    <section class="place-gallery" data-gallery="../img/places/mountains/gallery.json" aria-labelledby="place-gallery-title">
+      <div class="container">
+        <header class="place-gallery-header">
+          <h2 id="place-gallery-title">Mountain photo gallery</h2>
+          <p class="place-gallery-note" hidden></p>
+        </header>
+        <div class="place-gallery-grid"></div>
+        <p class="place-gallery-status" role="status" hidden></p>
+        <noscript><p>Enable JavaScript to browse this gallery.</p></noscript>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
   <footer class="bg-dark py-4">
     <div class="container">
       <div class="row py-2">
@@ -95,8 +97,6 @@
   <!-- JavaScript files-->
   <script src="../vendor/jquery/jquery.min.js"></script>
   <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="../vendor/owl.carousel2/owl.carousel.min.js"></script>
-  <script src="../js/front.js"></script>
 
   <!-- FontAwesome CSS - loading as last, so it doesn't block rendering-->
   <link crossorigin="anonymous" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css"

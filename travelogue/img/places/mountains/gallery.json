@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Malshej Ghat",
+    "location": "Western Ghats, Maharashtra",
+    "image": "../../mountains.JPG",
+    "alt": "Mist hanging over steep green slopes",
+    "description": "Malshej Ghat is a Western Ghats mountain pass known for its monsoon waterfalls and views over the surrounding valleys.",
+    "placeholder": true,
+    "mapQuery": "Malshej Ghat, Maharashtra"
+  },
+  {
+    "title": "Jarandeshwar Hill",
+    "location": "Satara, Maharashtra",
+    "image": "../../Jarandeshwar.jpg",
+    "alt": "Bells hanging above a hillside view",
+    "description": "Jarandeshwar rises east of Satara, with temples on the hill and views of the surrounding countryside."
+  }
+]

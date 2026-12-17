@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Kaas Plateau",
+    "location": "Satara, Maharashtra",
+    "image": "../../kaas.JPG",
+    "alt": "Yellow wildflowers stretching across a plateau",
+    "description": "This plateau near Satara is known for its seasonal wildflowers, which bloom around the monsoon."
+  },
+  {
+    "title": "Pune-Okayama Friendship Garden",
+    "location": "Pune, Maharashtra",
+    "image": "../../flower_manali.jpg",
+    "alt": "Flowers in bloom",
+    "description": "Also known as Pu La Deshpande Udyan, the garden is on Sinhagad Road in Pune.",
+    "placeholder": true
+  }
+]

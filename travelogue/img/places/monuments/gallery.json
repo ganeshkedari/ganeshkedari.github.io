@@ -1,0 +1,45 @@
+[
+  {
+    "title": "Charminar",
+    "location": "Hyderabad, Telangana",
+    "image": "Charminar.jpg",
+    "alt": "Charminar’s central arch and two lit minarets against a cloudy sky",
+    "description": "Warm light picks out the main arch and two of Charminar’s four minarets. The Qutb Shahi monument stands in Hyderabad’s Old City."
+  },
+  {
+    "title": "Hawa Mahal",
+    "location": "Jaipur, Rajasthan",
+    "image": "HavaMahal.jpg",
+    "alt": "Close-up of Hawa Mahal’s pink façade and rows of ornate windows",
+    "description": "The close angle shows how tightly the small ornamental windows are packed across the pink façade of Jaipur’s Palace of Winds."
+  },
+  {
+    "title": "Humayun’s Tomb",
+    "location": "New Delhi, Delhi",
+    "image": "HumayunTomb.jpg",
+    "alt": "Visitors on the central walkway toward a red sandstone tomb and pale dome",
+    "description": "The central garden path leads straight to Humayun’s red sandstone mausoleum and its pale dome. The tomb is a UNESCO World Heritage Site."
+  },
+  {
+    "title": "Jaswant Thada",
+    "location": "Jodhpur, Rajasthan",
+    "image": "Jasawant_Thada_Jodhpur.jpg",
+    "alt": "White marble memorial with domed pavilions against a blue sky",
+    "description": "Sunlight brings out the carved marble and domed pavilions of Jaswant Thada, a memorial to Maharaja Jaswant Singh II."
+  },
+  {
+    "title": "Longewala War Memorial",
+    "location": "Jaisalmer, Rajasthan",
+    "image": "Longewala.jpg",
+    "alt": "Soldier statue above a red memorial courtyard lined with flags",
+    "description": "A soldier’s statue stands above the stepped red courtyard. The memorial commemorates the Battle of Longewala during the 1971 war."
+  },
+  {
+    "title": "Savitribai Phule Pune University Main Building",
+    "location": "Pune, Maharashtra",
+    "image": "Pune_University.jpg",
+    "alt": "Arcaded stone university building with a central clock tower and gardens",
+    "description": "Stone arcades and a tall central tower frame the university’s Main Building, formerly a residence of the governors of Bombay.",
+    "mapQuery": "Savitribai Phule Pune University Main Building, Pune, Maharashtra"
+  }
+]

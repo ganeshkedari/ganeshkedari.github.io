@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Hurda platter",
+    "location": "Baramati, Maharashtra",
+    "image": "../../Hurda.jpg",
+    "alt": "Platter of fresh green grains with sides",
+    "description": "Hurda is tender green jowar roasted while it is still fresh and served with accompaniments.",
+    "mapQuery": "Agri Tourism Baramati, Maharashtra"
+  },
+  {
+    "title": "Modak",
+    "location": "Pune, Maharashtra",
+    "image": "../../modak.jpg",
+    "alt": "Plate filled with small pleated sweet dumplings",
+    "description": "Modak are sweet dumplings often associated with Ganesh Chaturthi.",
+    "mapQuery": "Modak shops in Pune, Maharashtra"
+  }
+]

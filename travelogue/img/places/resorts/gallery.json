@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Adventure Maval Resort Pool",
+    "location": "Panshet, Maharashtra",
+    "image": "Adventure_Maval_Resort.jpg",
+    "alt": "Circular pool with a central water feature overlooking hills and a reservoir",
+    "description": "A circular pool and umbrella-shaped water feature face the hills around Panshet Reservoir at Adventure Maval Resort.",
+    "mapQuery": "Adventure Maval Resort, Panshet, Maharashtra"
+  },
+  {
+    "title": "Garden Walk at Sunny’s World",
+    "location": "Pune, Maharashtra",
+    "image": "Sunnys_World_Panshet.jpg",
+    "alt": "Wooden steps and branch-like railings through a lush garden",
+    "description": "Branch-like railings frame a short flight of wooden steps through the garden at Sunny’s World.",
+    "mapQuery": "Sunny’s World Resort, Pashan-Sus Road, Pune"
+  }
+]
