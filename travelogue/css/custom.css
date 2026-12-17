@@ -1,1 +1,10 @@
 /* your styles go here */
+
+.travel-essentials-row {
+  row-gap: 1.5rem;
+}
+
+.essential-vehicle-image {
+  max-width: 100%;
+  object-fit: contain;
+}
